@@ -1,6 +1,6 @@
-# 3D printing skills for Claude
+# 3D printing skills for AI assistants
 
-Two skills that turn an idea or a 3D file into something you can show.
+Two skills that turn an idea or a 3D file into something you can show. Made and tested with Claude. Other assistants that read `SKILL.md` files may work too, but have not been tested.
 
 ![Laptop stand on a desk](zoltex999-makerworld/images/desk.jpg)
 
@@ -11,7 +11,11 @@ Two skills that turn an idea or a 3D file into something you can show.
 
 Both show you a preview and wait for your "go" before the long part.
 
-Open a skill's folder for its guide: how to install it, how to use it, and what to do when something goes wrong.
+## Install
+
+**The easy way:** open [INSTALL_PROMPT.md](INSTALL_PROMPT.md), copy the block and paste it into your AI assistant. It asks which skill you want, then installs it.
+
+**By hand:** open a skill's folder for its guide: how to install it, how to use it, and what to do when something goes wrong.
 
 The pictures are renders, not photos. Print a test before you trust a model.
 

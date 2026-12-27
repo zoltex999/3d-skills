@@ -1,0 +1,18 @@
+# 3D printing skills for Claude
+
+Two skills that turn an idea or a 3D file into something you can show.
+
+![Laptop stand on a desk](zoltex999-makerworld/images/desk.jpg)
+
+| Skill | You give | You get |
+|---|---|---|
+| [zoltex999-makerworld](zoltex999-makerworld) | A sentence, such as "a stand for my laptop" | A printable model, a short film, five renders and two covers |
+| [zoltex999-renders](zoltex999-renders) | Your 3D file | Five realistic pictures of it |
+
+Both show you a preview and wait for your "go" before the long part.
+
+Open a skill's folder for its guide: how to install it, how to use it, and what to do when something goes wrong.
+
+The pictures are renders, not photos. Print a test before you trust a model.
+
+Made by zoltex999 with Claude. Not affiliated with Anthropic, Bambu Lab or MakerWorld.

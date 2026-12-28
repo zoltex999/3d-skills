@@ -4,7 +4,7 @@ Write a Python tool that turns the parts in `project.json` into photoreal pictur
 
 ## How it is used
 
-It takes a list of shot letters, plus two optional words. `preview` makes small quick pictures and one contact sheet, three per row, `out/board-renders.png`. `tall` swaps width and height. Finals go to `out/<slug>-render-<n>.png`, with A as 1, B as 2 and so on.
+It takes a list of shot letters, plus two optional words. `preview` makes small quick pictures and one contact sheet, three per row, called `board-renders`, in `out/`. `tall` swaps width and height. Finals go to `out/` as PNG, called `<slug>-render-<n>`, with A as 1, B as 2 and so on.
 
 | Mode | Size | Samples |
 |---|---|---|

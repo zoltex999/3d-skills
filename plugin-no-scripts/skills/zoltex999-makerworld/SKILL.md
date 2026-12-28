@@ -113,7 +113,7 @@ Write the film tool from `briefs/film.md`. Then make small versions of everythin
 - the film in both formats, frames 20, 58, 65, 80, 95, 110, 135, 190, 230, 252, 290, 320, 350, 385, 410, 440, 475 and 569
 - the five renders
 
-This takes about five minutes to compute. Open `out/board-film-4x3.png`, `out/board-film-3x4.png` and `out/board-renders.png`, and judge them like an art director who did not make them:
+This takes about five minutes to compute. Open the three contact sheets in `out/`: both film formats and the renders, and judge them like an art director who did not make them:
 
 - Does the object read at once, at the size of a phone thumbnail?
 - Any text cut, crowded, touching the object, or too small?

@@ -2,16 +2,12 @@
 
 Two skills for people who 3D print. One designs an object from a sentence. The other makes realistic pictures of a 3D file you already have. Both show you a preview and wait for your approval before the long renders.
 
-![Render of a laptop stand on a desk](images/desk.jpg)
-
 ## Skills
 
 | Skill | You give | You get |
 |---|---|---|
 | zoltex999-makerworld | A sentence, such as "make me a stand for a 14 inch laptop" | STL, STEP, 3MF and GLB files, a 19 second film, five renders and two covers |
 | zoltex999-renders | An STL, 3MF, STEP, OBJ, GLB or PLY file | Five realistic pictures of the object |
-
-![Render of a close-up with visible layer lines](images/macro.jpg)
 
 ## How to use it
 

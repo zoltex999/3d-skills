@@ -6,8 +6,8 @@ The look is a flat graphic poster with a real 3D object in it: full areas of one
 
 ## How it is used
 
-- **sheet**: given a format and a list of frames, draws them small on one contact sheet, `out/board-film-4x3.png` or `out/board-film-3x4.png`
-- **cover**: draws the last frame, `out/<slug>-cover-<format>.png`
+- **sheet**: given a format and a list of frames, draws them small on one contact sheet, called `board-film-4x3` or `board-film-3x4`, in `out/`
+- **cover**: draws the last frame as a PNG in `out/`, called `<slug>-cover-<format>`
 - **film**: draws all frames in pieces, one process per processor core, encodes each piece to its own file, joins them without encoding again, and adds the music if there is one
 
 Any frame can be drawn alone, from its number. Nothing depends on the frame before it. That is what makes sheets and parallel work possible.

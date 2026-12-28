@@ -98,21 +98,13 @@ Decide this before writing the film tool. It is what separates a launch film fro
 
 Fill in `film`, and `shots` where the defaults do not suit the object.
 
-### Music, then stop
+### Music
 
 Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, a drop at 13, a landing at 15.5.
 
-- **They gave a track:** use it and carry on.
-- **A music tool is connected:** check that the generation is covered by their credits, then make one instrumental track with the tempo and timeline above. Do not download it yourself, through the tool, a script or a browser. As soon as it is ready, **stop** and send one message with:
-  - the link to the track on the music service
-  - what to do: "Listen to it. If you like it, download it with the button on that page and attach the file here."
-  - what the service's current terms say about their plan, in one sentence: downloads, credit to give, allowed uses. Look it up, since a visible button does not prove that the plan includes downloads. ElevenLabs is an example: in December 2026 its music terms listed downloads as not permitted on the Free plan. Say it plainly and let them decide
-  - the other two choices: attach any track they have the right to use, or say "silent"
+If they already gave a track, use it. Otherwise ask one question: do they want to attach a track that they have the right to use, or keep the film silent? Tell them the tempo, so they can choose one that fits. Then wait for the answer.
 
-  Then end the turn. Do not start the previews or the renders until they answer.
-- **No music tool:** ask whether they want to attach a track, and carry on with a silent film if they do not.
-
-The person downloads the file, because it is their account and their agreement with the service. When the file arrives, check that it plays, lasts at least 19 seconds and sits near 120 BPM. Never make the music with a script: a silent film is better than beeps.
+When a file arrives, check that it plays, lasts at least 19 seconds and sits near 120 BPM. Do not generate music, with a music service or with a program. A silent film is fine.
 
 ## 6. Preview
 

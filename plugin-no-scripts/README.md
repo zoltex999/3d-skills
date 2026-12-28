@@ -19,6 +19,7 @@ Write what you want, in any language:
 
 - "Make me a stand for a 14 inch laptop. My printer is a Bambu Lab A1."
 - "Make realistic pictures of this file. Frame in grey, clips in orange."
+- "Design a hook for my headphones that clamps on a 25 mm desk. No screws. Show me the model first."
 
 Look at the preview, ask for changes, then say "go". The film and pictures take 30 to 40 minutes with zoltex999-makerworld. The five pictures take about 20 minutes with zoltex999-renders. Claude writes its tools first, so the first object takes longer.
 
@@ -46,9 +47,21 @@ A version of these skills with ready-made scripts is in the same repository, in 
 
 On your own computer you need Python 3.13.
 
-## Data
+## Privacy
 
-The tools run where Claude runs its commands. They read the files you give and write the results in the working folder. The instructions ask for no upload of your files and no tracking. zoltex999-makerworld may look up the published size of a commercial product, and may use a music tool if you have connected one. It never downloads the track: it asks you to do it.
+The plugin has no server and its author receives nothing. It collects, stores and shares no personal data.
+
+- Claude reads the 3D files you give it and writes the results in the working folder. The instructions never ask it to send your files anywhere.
+- zoltex999-makerworld may search the web for the published size of a commercial product, such as a laptop. That search holds the product name.
+- Package downloads go to the registries listed above.
+- What you write to Claude is handled under Anthropic's own privacy policy.
+
+## If something goes wrong
+
+- **Blender does not install**: check that Python is version 3.13, and see the table above.
+- **The object lies on its side or in pieces**: say how it stands and how it goes together. Claude shows a new preview.
+- **The film or pictures take hours**: ask Claude to check its tool against the brief. The time it should take is written there.
+- **Anything else, or a security problem**: open an issue at https://github.com/zoltex999/3d-skills/issues
 
 ## Limits
 

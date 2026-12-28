@@ -57,7 +57,7 @@ Then:
 - **Measure your real object.** Claude cannot check a size it was never given.
 - **Print a test before you trust it.** Nothing is tested in real life.
 - **Pictures are renders, not photos.** Say so when you publish. MakerWorld also asks for real photos of the print.
-- **The film is silent** unless you give a music file or connect a music tool.
+- **The film is silent** unless you attach a track. With a music tool connected, Claude makes one, then stops and asks you to download it yourself and attach it. Check that your plan with that service lets you download and use it.
 - It needs a place where Claude can run code and install packages. The first setup downloads Blender and takes a few minutes.
 - It uses a good amount of your Claude usage, since it writes, renders and checks everything.
 

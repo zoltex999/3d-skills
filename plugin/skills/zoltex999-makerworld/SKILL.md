@@ -84,6 +84,22 @@ Decide this before touching a script. It is what separates a launch film from ge
 
 Fill in `film`, and `shots` where the defaults do not suit the object.
 
+### Music, then stop
+
+Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, a drop at 13, a landing at 15.5.
+
+- **They gave a track:** use it and carry on.
+- **A music tool is connected:** check that the generation is covered by their credits, then make one instrumental track with the tempo and timeline above. Do not download it yourself, through the tool, a script or a browser. As soon as it is ready, **stop** and send one message with:
+  - the link to the track on the music service
+  - what to do: "Listen to it. If you like it, download it with the button on that page and attach the file here."
+  - what the service's current terms say about their plan, in one sentence: downloads, credit to give, allowed uses. Look it up, since a visible button does not prove that the plan includes downloads. ElevenLabs is an example: in December 2026 its music terms listed downloads as not permitted on the Free plan. Say it plainly and let them decide
+  - the other two choices: attach any track they have the right to use, or say "silent"
+
+  Then end the turn. Do not start the previews or the renders until they answer.
+- **No music tool:** ask whether they want to attach a track, and carry on with a silent film if they do not.
+
+The person downloads the file, because it is their account and their agreement with the service. When the file arrives, check that it plays, lasts at least 19 seconds and sits near 120 BPM. Never make the music with a script: a silent film is better than beeps.
+
 ## 6. Preview
 
 ```
@@ -106,11 +122,7 @@ Fix and preview again until it holds. This is the cheap place to be demanding. S
 
 ## 7. Produce
 
-**Sound first**, because the film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, a drop at 13, a landing at 15.5. In order of preference:
-
-1. a track the person supplies
-2. a music tool connected to the session. Give it the tempo and the timeline above. Check its cost and its licence, and pass the licence on to the person
-3. no sound. A silent film is better than beeps made with a script, so never synthesise the music yourself
+Use the file the person attached in step 5, or none for a silent film. If they send a track after the film is done, add it to the finished files instead of rendering again: `ffmpeg -i film.mp4 -i music.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-15:TP=-1.5,afade=t=out:st=18.2:d=0.8" -ar 48000 -c:a aac -b:a 192k -t 19 -movflags +faststart film-music.mp4`
 
 ```
 bash scripts/film.sh music.wav        # leave the file out for a silent film
@@ -131,7 +143,7 @@ model/    GLB
 README.txt   print settings, assembly, what was not tested
 ```
 
-Send the files with a few lines: what to print and how, what has not been tested, and any licence attached to the music.
+Send the files with a few lines: what to print and how, what has not been tested, and the credit or limits that come with the music.
 
 Be straight about the pictures. They are renders, not photographs. MakerWorld and similar sites ask for real photos of the printed object, and their rules change, so check the current ones before advising. Models made mostly by AI may also need a label there. Never upload or publish anything unless the person asks for it.
 

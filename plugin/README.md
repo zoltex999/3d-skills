@@ -36,7 +36,7 @@ If pip reports a system-managed Python, the setup uses its `--break-system-packa
 
 ## Data
 
-The scripts run where Claude runs its commands. They read the files you give and write the results in the working folder. They do not upload your files and contain no tracking. zoltex999-makerworld may look up the published size of a commercial product, and may use a music tool if you have connected one.
+The scripts run where Claude runs its commands. They read the files you give and write the results in the working folder. They do not upload your files and contain no tracking. zoltex999-makerworld may look up the published size of a commercial product, and may use a music tool if you have connected one. It never downloads the track: it asks you to do it.
 
 ## Limits
 

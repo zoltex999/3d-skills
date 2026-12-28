@@ -17,7 +17,7 @@ Write to the person in their language, in short plain sentences. They want the o
 
 ## Setup
 
-Run once, before modelling: `bash scripts/setup.sh`. It must end with `READY`. It installs build123d, Blender as a Python module, two open-licence fonts, and compiles the film renderer. If it prints `NO_BPY` or `NO_FFMPEG`, solve that now rather than after the gate.
+Run once, before modelling: `bash scripts/setup.sh`. It must end with `READY`. It installs build123d, Blender as a Python module, two open-licence fonts, and compiles the film renderer. It needs Python 3.13. If the computer has another version, create a virtual environment with 3.13 and activate it in every command that uses these scripts. If setup stops, it prints what is missing: tell the person, and ask before installing system tools. Solve it now rather than after the gate.
 
 If this skill was pasted into the chat, there is no `scripts` folder yet. The files are at the end under "Script files". Save each one exactly as given into `scripts/`, then run setup. If the skill arrived as an attached file, extract the blocks from that file with a few lines of Python instead of retyping them.
 

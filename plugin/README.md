@@ -30,9 +30,21 @@ The first use runs the `setup.sh` script of the skill. It needs network access t
 - from PyPI, for zoltex999-makerworld only: cairocffi, fonttools, brotli, pillow and manifold3d
 - from npm, for zoltex999-makerworld only: the open-licence fonts Dela Gothic One and Archivo, from Fontsource
 
-With zoltex999-makerworld, the setup also compiles `raster.c`, the film renderer included in the plugin. That skill needs bash, npm, a C compiler and ffmpeg.
+With zoltex999-makerworld, the setup also compiles `raster.c`, the film renderer included in the plugin. That skill needs bash, npm, a C compiler, ffmpeg and the cairo library.
 
-If pip reports a system-managed Python, the setup uses its `--break-system-packages` option. Use a virtual environment if you do not want packages added to your system Python.
+Outside a virtual environment, the setup uses pip's `--break-system-packages` option. Use a virtual environment if you do not want packages added to your system Python.
+
+## What it runs on
+
+| Where | Works? |
+|---|---|
+| Claude app, with code execution on | Yes. This is where it was tested |
+| Linux, x86_64 | Should work. Same system as the test |
+| Mac with Apple Silicon, macOS 13 or later | Should work, not tested |
+| Windows | Use WSL. Not tested |
+| Mac with an Intel chip, Linux on ARM | No. Blender has no module for them |
+
+On your own computer you need Python 3.13. zoltex999-makerworld also needs npm, ffmpeg, the cairo library and a C compiler. The setup checks this first and tells you what is missing.
 
 ## Data
 

@@ -52,6 +52,18 @@ Then:
 3. It shows you the model and **waits**. Ask for changes, or say "go".
 4. After your "go", it makes the film and the pictures. Allow 30 to 40 minutes.
 
+## What it runs on
+
+| Where | Works? |
+|---|---|
+| Claude app, with code execution on | Yes. This is where it was tested |
+| Linux, x86_64 | Should work. Same system as the test |
+| Mac with Apple Silicon, macOS 13 or later | Should work, not tested |
+| Windows | Use WSL. Not tested |
+| Mac with an Intel chip, Linux on ARM | No. Blender has no module for them |
+
+On your own computer you need Python 3.13, npm, ffmpeg, the cairo library and a C compiler. The setup checks this first and tells you what is missing.
+
 ## Good to know
 
 - **Measure your real object.** Claude cannot check a size it was never given.

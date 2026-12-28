@@ -17,7 +17,7 @@ Write to the person in their language, in short plain sentences.
 
 ## Setup
 
-`bash scripts/setup.sh` once. It must end with `READY`. It installs Blender as a Python module and the mesh tools.
+`bash scripts/setup.sh` once. It must end with `READY`. It installs Blender as a Python module and the mesh tools. It needs Python 3.13. If the computer has another version, create a virtual environment with 3.13 and activate it in every command that uses these scripts. If setup stops, it prints what is missing: tell the person, and ask before installing system tools.
 
 If this skill was pasted into the chat, there is no `scripts` folder yet. The files are at the end under "Script files". Save each one exactly as given into `scripts/`. If the skill arrived as an attached file, extract the blocks from it with a few lines of Python instead of retyping them.
 

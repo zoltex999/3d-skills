@@ -44,8 +44,10 @@ Check that each SKILL.md is in place and that its name matches its folder. Then 
 - whether I must restart you or open a new chat
 - one sentence I can type to try each skill
 - that the first use runs scripts/setup.sh, which downloads Blender and Python packages. Do not run it now. Ask me first when the time comes.
+- that both skills need Python 3.13. If I have another version, suggest a virtual environment
 - on Windows, that the scripts need bash, so WSL is the safest choice
-- for zoltex999-makerworld, that it also needs ffmpeg, npm and a C compiler. Check whether they are there and tell me what is missing. Do not install them without asking.
+- on a Mac with an Intel chip or on Linux ARM, that these skills will not work, because Blender has no module for them
+- for zoltex999-makerworld, that it also needs ffmpeg, npm, the cairo library and a C compiler. Check whether they are there and tell me what is missing. Do not install them without asking.
 Never say that something is installed if you have not checked it. Then stop.
 
 STEP 5. IF YOU CANNOT RUN COMMANDS ON MY COMPUTER

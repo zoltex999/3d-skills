@@ -17,7 +17,7 @@ Write to the person in their language, in short plain sentences.
 
 ## Setup
 
-`bash scripts/setup.sh` once. It must end with `READY`. It installs Blender as a Python module and the mesh tools.
+`bash scripts/setup.sh` once. It must end with `READY`. It installs Blender as a Python module and the mesh tools. It needs Python 3.13. If the computer has another version, create a virtual environment with 3.13 and activate it in every command that uses these scripts. If setup stops, it prints what is missing: tell the person, and ask before installing system tools.
 
 If this skill was pasted into the chat, there is no `scripts` folder yet. The files are at the end under "Script files". Save each one exactly as given into `scripts/`. If the skill arrived as an attached file, extract the blocks from it with a few lines of Python instead of retyping them.
 
@@ -141,10 +141,15 @@ Save each block under the path in its heading, unchanged. They depend on each ot
 ````bash
 #!/usr/bin/env bash
 set -e
+cd "$(dirname "$0")"
+stop(){ echo "$1"; exit 1; }
+command -v python3 >/dev/null || stop "NO_PYTHON: install Python 3.13."
+python3 -c "import sys;sys.exit(sys.version_info<(3,11))" || stop "OLD_PYTHON: these skills need Python 3.13. Create a virtual environment with it (python3.13 -m venv ~/.venvs/3d), activate it, then run this again."
 PIP="python3 -m pip install -q"
-python3 -m pip install -q --help 2>/dev/null | grep -q break-system-packages && PIP="$PIP --break-system-packages"
+[ "$(python3 -c "import sys;print(sys.prefix!=sys.base_prefix)")" = True ] || { python3 -m pip install --help 2>/dev/null | grep -q break-system-packages && PIP="$PIP --break-system-packages"; }
 $PIP numpy opencv-python-headless trimesh networkx lxml scipy build123d
-python3 -c "import bpy" 2>/dev/null || $PIP bpy || { echo "NO_BPY: pip has no bpy for this Python. Install a Python version that bpy supports."; exit 1; }
+python3 -c "import bpy" 2>/dev/null || $PIP bpy || stop "NO_BPY: no Blender module for this Python or this computer. It needs Python 3.13 on Windows, Linux x86_64 or a Mac with Apple Silicon and macOS 13 or later."
+python3 -c "import bpy" || stop "BPY_BROKEN: Blender is installed but does not start. On Linux, a system library is usually missing: the line above names it."
 echo READY
 ````
 

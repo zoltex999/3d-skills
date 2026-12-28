@@ -58,6 +58,18 @@ Then:
 2. It asks if the object is the right way up, put together correctly and in the right colours. Then it **waits**.
 3. Say "go". The five final pictures take about 20 minutes.
 
+## What it runs on
+
+| Where | Works? |
+|---|---|
+| Claude app, with code execution on | Yes. This is where it was tested |
+| Linux, x86_64 | Should work. Same system as the test |
+| Mac with Apple Silicon, macOS 13 or later | Should work, not tested |
+| Windows | Use WSL. Not tested |
+| Mac with an Intel chip, Linux on ARM | No. Blender has no module for them |
+
+On your own computer you need Python 3.13. The setup checks this first and tells you what is missing.
+
 ## Good to know
 
 - **Several parts on one plate?** Claude has to work out how they fit together, and it can be wrong. Look at the preview closely, or tell it how they go.

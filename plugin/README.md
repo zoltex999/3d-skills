@@ -13,6 +13,12 @@ Two skills for people who 3D print. One designs an object from a sentence. The o
 
 ![Render of a close-up with visible layer lines](images/macro.jpg)
 
+## Install in Claude Code
+
+```bash
+claude plugin marketplace add zoltex999/3d-skills && claude plugin install zoltex999-3d@zoltex999
+```
+
 ## How to use it
 
 Write what you want, in any language:

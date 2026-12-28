@@ -1,0 +1,15 @@
+{
+  "name": "zoltex999",
+  "description": "3D printing skills by zoltex999",
+  "owner": {
+    "name": "zoltex999",
+    "url": "https://github.com/zoltex999"
+  },
+  "plugins": [
+    {
+      "name": "zoltex999-3d",
+      "source": "./plugin",
+      "description": "Design a 3D-printable object from one sentence, or turn a 3D file into realistic pictures, with a preview to approve before the long renders."
+    }
+  ]
+}

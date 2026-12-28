@@ -13,7 +13,13 @@ Both show you a preview and wait for your "go" before the long part.
 
 ## Install
 
-**The easy way:** open [INSTALL_PROMPT.md](INSTALL_PROMPT.md), copy the block and paste it into your AI assistant. It asks which skill you want, then installs it.
+**Claude Code:** install both skills with one line in your terminal:
+
+```bash
+claude plugin marketplace add zoltex999/3d-skills && claude plugin install zoltex999-3d@zoltex999
+```
+
+**Any other assistant:** open [INSTALL_PROMPT.md](INSTALL_PROMPT.md), copy the block and paste it into your AI assistant. It asks which skill you want, then installs it.
 
 **By hand:** open a skill's folder for its guide: how to install it, how to use it, and what to do when something goes wrong.
 

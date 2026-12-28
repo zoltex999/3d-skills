@@ -25,7 +25,7 @@ claude plugin marketplace add zoltex999/3d-skills && claude plugin install zolte
 
 The pictures are renders, not photos. Print a test before you trust a model.
 
-The skills themselves are in [plugin](plugin), packaged as a Claude plugin.
+The skills themselves are in [plugin](plugin), packaged as a Claude plugin. [plugin-no-scripts](plugin-no-scripts) holds a second version without any script: Claude writes the tools itself from written instructions. It is slower the first time, and results vary more.
 
 Licence: [PolyForm Noncommercial 1.0.0](LICENSE).
 

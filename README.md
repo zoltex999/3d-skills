@@ -19,4 +19,8 @@ Both show you a preview and wait for your "go" before the long part.
 
 The pictures are renders, not photos. Print a test before you trust a model.
 
+The skills themselves are in [plugin](plugin), packaged as a Claude plugin.
+
+Licence: [PolyForm Noncommercial 1.0.0](LICENSE).
+
 Made by zoltex999 with Claude. Not affiliated with Anthropic, Bambu Lab or MakerWorld.

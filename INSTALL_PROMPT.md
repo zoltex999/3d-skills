@@ -32,9 +32,9 @@ On Windows, ~ means %USERPROFILE%.
 
 Then:
 1. Download the repository into a new temporary folder, with git clone --depth 1, or as a ZIP from https://github.com/zoltex999/3d-skills/archive/refs/heads/main.zip if git is missing. If access is refused, the repository may be private: tell me and stop. Never ask me to paste a password or a token.
-2. Read SKILL.md and the files in scripts/ of each skill I chose. Tell me in one or two sentences what they do, and warn me if anything looks unsafe.
+2. The skills are in plugin/skills/ of the repository. Read SKILL.md and the files in scripts/ of each skill I chose. Tell me in one or two sentences what they do, and warn me if anything looks unsafe.
 3. If a skill with the same name is already installed, ask me before you replace it.
-4. Copy only the folders I chose, whole, into the skills folder. Keep their names. The result must be <skills folder>/<skill name>/SKILL.md with scripts/ beside it.
+4. Copy only the folders I chose from plugin/skills/, whole, into the skills folder. Keep their names. The result must be <skills folder>/<skill name>/SKILL.md with scripts/ beside it.
 5. Remove only the temporary folder that you created.
 Change nothing else on my computer. Do not use sudo or administrator rights.
 

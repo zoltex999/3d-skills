@@ -52,7 +52,7 @@ Light positions are in millimetres before scaling by S. Colours are defaults tha
 | Exposure cap, stops | 1.0 | 1.3 | 1.5 | 1.0 | 2.9 |
 
 - **Sky**: `bpy` ships small EXR skies under its `datafiles/studiolights/world` folder. Use those of the names above. If they are missing, use a pale grey.
-- **A**: low warm sun from the left through a window. Put thin black bars between the sun and the object, hidden from the camera, so soft window shadows fall across the scene. Sun angle 1.6 degrees. Add a weak, large, cool fill light from the right.
+- **A**: low warm sun through a window on the left. Put thin black bars between the sun and the object, hidden from the camera, so soft window shadows fall across the scene. Sun angle 1.6 degrees. Add a weak, large, cool fill light from the right.
 - **B**: each part lies in its print orientation, side by side, 14 mm apart. The mat has thin lines every 10 mm and stronger ones every 50 mm, slightly worn. Warm key from the back left, soft cool fill from the right.
 - **C**: warm, narrow key from the front left, wide cool light from the right. The camera aims at `at` and frames `size` millimetres.
 - **D**: large soft window light from the left, weak cool fill from the right. The props appear here. Wood needs stretched grain, not round noise.

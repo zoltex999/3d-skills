@@ -26,7 +26,7 @@ This skill contains no program. It contains two briefs, and you write the tools 
 
 Write each tool in full, test it on the real file, and fix it until every point under "Done when" is true. A tool that runs without error is not enough: open the picture it makes and look. If a `tools/` folder from an earlier object exists and still works, reuse it.
 
-What the tools need, installed from PyPI into a virtual environment: Python 3.13 and the packages bpy (Blender as a module), trimesh, networkx, lxml, scipy, numpy and opencv-python-headless, plus build123d for STEP files. `bpy` exists for Windows, Linux x86_64 and Macs with Apple Silicon and macOS 13 or later, not for Intel Macs or Linux on ARM. Check this first. If something is missing, tell the person, and ask before installing system tools.
+What the tools rely on: Python 3.13 with the modules bpy (Blender), trimesh, networkx, lxml, scipy, numpy and OpenCV, plus build123d for STEP files. `bpy` exists for Windows, Linux x86_64 and Macs with Apple Silicon and macOS 13 or later, not for Intel Macs or Linux on ARM. Check that they are present first. If something is missing, name it, say what it is for and stop. Do not add software to the machine on your own: the person decides whether they want it and how.
 
 Work in a new folder per object.
 

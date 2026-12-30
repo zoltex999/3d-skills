@@ -27,13 +27,13 @@ This skill contains no program. It contains briefs, and you write the tools your
 
 Read a brief when you reach its step, not before. Write the tool in full, test it on the real object, and fix it until every point under "Done when" is true. A tool that runs without error is not enough: open the picture it makes and look. If a `tools/` folder from an earlier object exists and still works, reuse it.
 
-What the tools need, installed from the usual package registries into a virtual environment:
+What the tools rely on:
 
 - Python 3.13, because Blender's `bpy` module needs that version. It exists for Windows, Linux x86_64 and Macs with Apple Silicon and macOS 13 or later, not for Intel Macs or Linux on ARM
-- the Python packages bpy, build123d, trimesh, manifold3d, networkx, lxml, scipy, numpy, opencv-python-headless, and for the film cairocffi, fonttools and brotli
-- for the film only: ffmpeg, the cairo library, a C compiler, and two open-licence fonts, Dela Gothic One and Archivo SemiBold, from Fontsource
+- the Python modules bpy, build123d, trimesh, manifold3d, networkx, lxml, scipy, numpy and OpenCV, and for the film cairocffi, fonttools and brotli
+- for the film only: ffmpeg, the cairo library, a C compiler, and two open-licence fonts, Dela Gothic One and Archivo SemiBold
 
-Check for these before modelling, so a missing one shows up now rather than after the gate. Tell the person what is missing, and ask before installing system tools.
+Check for these before modelling, so a missing one shows up now rather than after the gate. If something is missing, name it, say what it is for and stop. Do not add software to the machine on your own: the person decides whether they want it and how. If only a film tool is missing, offer to go on without the film.
 
 Work in a folder per object. The tools read `project.json` there and write to `out/`.
 
@@ -91,7 +91,7 @@ Decide this before writing the film tool. It is what separates a launch film fro
 
 - **One idea.** Say in a sentence why someone would want this object. The film exists to land that sentence.
 - **Colour from the object.** Background, accent and ink are chosen around the filament colours. The object must stand out on all three, since it appears on each. Avoid the reflex palettes: purple to blue gradients, neon on black, beige with terracotta.
-- **Type with a voice.** One heavy display face and one quiet text face. Defaults are Dela Gothic One and Archivo. Change them when another pair suits the object. Fontsource has many open-licence families.
+- **Type with a voice.** One heavy display face and one quiet text face. Defaults are Dela Gothic One and Archivo. Change them when another pair suits the object. Use fonts whose licence allows it.
 - **Few words, all true.** The name is one or two short words. Claims and facts are things measured on the model: part count, size, angle, screws. Never print time or weight unless a slicer or the person gave the figure. Never "revolutionary", "elevate", "seamless".
 - **A tagline a person could say.** Two or three lines, plain, with a little wit if it comes naturally.
 - **Close-ups show decisions.** Pick the joint, the curve, the lip. Not random corners.

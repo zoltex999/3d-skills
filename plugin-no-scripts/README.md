@@ -19,25 +19,22 @@ Write what you want, in any language:
 
 Look at the preview, ask for changes, then say "go". The film and pictures take 30 to 40 minutes with zoltex999-makerworld. The five pictures take about 20 minutes with zoltex999-renders. Claude writes its tools first, so the first object takes longer.
 
-## What it installs and runs
+## What it needs
 
 This plugin contains no program, only written instructions. Claude reads them and writes its own Python tools, and one small C renderer for the film, in the folder of your object. You can read these tools before they run. Two people can get slightly different tools, so results vary a little.
 
-To run them, Claude needs network access to package registries. It installs, in a virtual environment:
+These tools rely on software that must already be on the machine:
 
-- from PyPI, for both skills: numpy, opencv-python-headless, trimesh, networkx, lxml, scipy, build123d and bpy (Blender as a Python module)
-- from PyPI, for zoltex999-makerworld only: cairocffi, fonttools, brotli and manifold3d
-- from Fontsource, for zoltex999-makerworld only: the open-licence fonts Dela Gothic One and Archivo
+- for both skills: Python 3.13 with the modules bpy (Blender), numpy, OpenCV, trimesh, networkx, lxml, scipy and build123d
+- for zoltex999-makerworld only: the Python modules cairocffi, fonttools, brotli and manifold3d, the cairo library, ffmpeg, a C compiler, and the open-licence fonts Dela Gothic One and Archivo
 
-The film also needs ffmpeg, the cairo library and a C compiler. Claude asks before it installs system tools.
-
-A version of these skills with ready-made scripts is in the same repository, in the `plugin` folder.
+Claude looks for them first. If something is missing, it names it, says what it is for and stops there. The plugin never adds software to your machine by itself: that choice is yours.
 
 ## What it runs on
 
 | Where | Works? |
 |---|---|
-| Claude app, with code execution on | Should work, if package downloads are allowed |
+| Claude app, with code execution on | Should work, if the software above is available there |
 | Linux x86_64, Windows, Mac with Apple Silicon and macOS 13 or later | Should work, not tested |
 | Mac with an Intel chip, Linux on ARM | No. Blender has no module for them |
 
@@ -49,12 +46,11 @@ The plugin has no server and its author receives nothing. It collects, stores an
 
 - Claude reads the 3D files you give it and writes the results in the working folder. The instructions never ask it to send your files anywhere.
 - zoltex999-makerworld may search the web for the published size of a commercial product, such as a laptop. That search holds the product name.
-- Package downloads go to the registries listed above.
 - What you write to Claude is handled under Anthropic's own privacy policy.
 
 ## If something goes wrong
 
-- **Blender does not install**: check that Python is version 3.13, and see the table above.
+- **Claude says that Blender is missing**: its Python module, bpy, needs Python 3.13. See the table above for the machines it exists for.
 - **The object lies on its side or in pieces**: say how it stands and how it goes together. Claude shows a new preview.
 - **The film or pictures take hours**: ask Claude to check its tool against the brief. The time it should take is written there.
 - **Anything else, or a security problem**: open an issue at https://github.com/zoltex999/3d-skills/issues

@@ -100,11 +100,22 @@ Fill in `film`, and `shots` where the defaults do not suit the object.
 
 ### Music
 
-Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, a drop at 13, a landing at 15.5.
+Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, the drums out at 13 while the tagline lands, one last hit at 15.5.
+
+**The sound to aim for.** A product launch by a company with taste: confident, warm, a little restrained. Generated tracks drift towards the stock music of a 2014 tutorial, and that cheapens a good film. Two tracks that work were measured, the one of the C5 Brace film and the one of the Claude Opus 5.5 announcement. They share four things:
+
+- **The bass carries it.** Once the groove is in, more than half of the energy sits below 150 Hz and less than 5 % above 2 kHz. The top stays soft and dark.
+- **One short idea.** A muted riff or two chords that repeat, in a minor or undecided key.
+- **Few sounds, few hits.** Three to five hits per second, with air between them.
+- **A shape.** It starts almost empty, fills up, stops for real once, then lands one last hit.
+
+If they ask what to look for, describe that sound in one sentence and name what dates a film: ukulele, whistling, glockenspiel, bells, a bright marimba in front, hand claps, cheerful piano chords, a happy four-chord loop, risers, a big EDM drop.
 
 If they already gave a track, use it. Otherwise ask one question: do they want to attach a track that they have the right to use, or keep the film silent? Tell them the tempo, so they can choose one that fits. Then wait for the answer.
 
 When a file arrives, check that it plays, lasts at least 19 seconds and sits near 120 BPM. Do not generate music, with a music service or with a program. A silent film is fine.
+
+You cannot hear the track, so measure it: the share of energy below 150 Hz and above 2 kHz, the level of each second, the hits per second. If it is bright, busy or flat, say so before the renders and let the person decide. Then make it fit. A track rarely lands on the cues by itself, and the C5 Brace one did not: it was recut. At 120 BPM a bar lasts 2 seconds, so rebuild the 19 seconds from whole beats of the file: a quiet bar at 0, the fullest groove at 2, a lighter bar at 10, the drums out at 13, the last hit at 15.5. Fade each join over about 10 milliseconds and keep the original file.
 
 ## 6. Preview
 

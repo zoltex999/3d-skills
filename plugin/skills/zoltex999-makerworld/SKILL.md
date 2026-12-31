@@ -86,12 +86,32 @@ Fill in `film`, and `shots` where the defaults do not suit the object.
 
 ### Music, then stop
 
-Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, a drop at 13, a landing at 15.5.
+Settle the music now, while the person is still there and before any long render. The film is cut on a beat: 120 BPM, 19 seconds, cuts every half second from second 2 to 4, hits at 8.0 and 8.5, the drums out at 13 while the tagline lands, one last hit at 15.5.
+
+**The sound to aim for.** A product launch by a company with taste: confident, warm, a little restrained. Generated tracks drift towards the stock music of a 2014 tutorial, and that cheapens a good film. Two tracks that work were measured, the one of the C5 Brace film and the one of the Claude Opus 5.5 announcement. They share four things:
+
+- **The bass carries it.** Once the groove is in, more than half of the energy sits below 150 Hz and less than 5 % above 2 kHz. The top stays soft and dark.
+- **One short idea.** A muted riff or two chords that repeat, in a minor or undecided key.
+- **Few sounds, few hits.** Three to five hits per second, with air between them.
+- **A shape.** It starts almost empty, fills up, stops for real once, then lands one last hit.
+
+**The prompt.** Start from this one. It made the C5 Brace track:
+
+> Minimal, confident tech product launch track, modern electronic pop, exactly 120 BPM, A minor, instrumental. Tight punchy kick, crisp finger snaps, round warm synth bass, playful muted marimba and pluck riff, clean spacious modern production. Starts with 2 seconds of sparse plucks alone, then the full groove drops at 0:02 and stays energetic and bouncy until 0:13. At 0:13 the drums cut out abruptly, leaving near silence, then one big final chord hit at 0:15.5 rings out and fades by 0:19.
+
+Keep the first words, the minor key, the round warm bass, the spacious production and the ending. Change one or two things so that two films do not sound the same: the instrument of the riff (felt piano, palm-muted guitar, soft electric piano, dry wooden knocks) or the feel of the groove.
+
+- **Describe the sound, never the object.** A ski part does not need "sunny mountain holiday": words like that bring the bells and the claps back.
+- **Leave out of the prompt:** ukulele, whistling, glockenspiel, bells, a bright marimba in front, hand claps, cheerful piano chords, a happy four-chord loop, risers, a big EDM drop, and the words happy, sunny, uplifting, inspiring, fun, corporate, background music.
+- **Four time cues at most.** A prompt that dictates every hit gives a jingle. The exact fit comes from the cut, below.
+- **Do not go abstract either.** Without a steady pulse and a riff, the cuts have nothing to land on.
+
+**Then, case by case:**
 
 - **They gave a track:** use it and carry on.
-- **A music tool is connected:** check that the generation is covered by their credits, then make one instrumental track with the tempo and timeline above. Do not download it yourself, through the tool, a script or a browser. As soon as it is ready, **stop** and send one message with:
+- **A music tool is connected:** check that the generation is covered by their credits, then make one instrumental track with that prompt. Do not download it yourself, through the tool, a script or a browser. As soon as it is ready, **stop** and send one message with:
   - the link to the track on the music service
-  - what to do: "Listen to it. If you like it, download it with the button on that page and attach the file here."
+  - what to do: "Listen to it. If you like it, download it with the button on that page and attach the file here. If it sounds like stock music, tell me what bothers you and I will change the prompt."
   - what the service's current terms say about their plan, in one sentence: downloads, credit to give, allowed uses. Look it up, since a visible button does not prove that the plan includes downloads. ElevenLabs is an example: in December 2026 its music terms listed downloads as not permitted on the Free plan. Say it plainly and let them decide
   - the other two choices: attach any track they have the right to use, or say "silent"
 
@@ -99,6 +119,8 @@ Settle the music now, while the person is still there and before any long render
 - **No music tool:** ask whether they want to attach a track, and carry on with a silent film if they do not.
 
 The person downloads the file, because it is their account and their agreement with the service. When the file arrives, check that it plays, lasts at least 19 seconds and sits near 120 BPM. Never make the music with a script: a silent film is better than beeps.
+
+You cannot hear the track, so measure it: the share of energy below 150 Hz and above 2 kHz, the level of each second, the hits per second. If it is bright, busy or flat, say so before the renders and let the person decide. Then make it fit. A track rarely lands on the cues by itself, and the C5 Brace one did not: it was recut. At 120 BPM a bar lasts 2 seconds, so rebuild the 19 seconds from whole beats of the file: a quiet bar at 0, the fullest groove at 2, a lighter bar at 10, the drums out at 13, the last hit at 15.5. Fade each join over about 10 milliseconds and keep the original file.
 
 ## 6. Preview
 
